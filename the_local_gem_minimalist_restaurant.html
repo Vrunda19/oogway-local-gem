@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-high": "#e9e8e5",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "surface-container-lowest": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "surface-bright": "#faf9f6",
+                    "on-primary-fixed-variant": "#3a4b3c",
+                    "secondary-container": "#e6e3d4",
+                    "on-surface": "#1a1c1a",
+                    "tertiary-container": "#6c6d6d",
+                    "inverse-on-surface": "#f2f1ee",
+                    "on-primary-fixed": "#0f1f13",
+                    "on-surface-variant": "#434843",
+                    "primary-fixed": "#d4e8d4",
+                    "surface": "#faf9f6",
+                    "on-secondary-fixed-variant": "#48473c",
+                    "on-primary": "#ffffff",
+                    "inverse-surface": "#2f312f",
+                    "primary-container": "#5f7161",
+                    "secondary-container": "#e7e4d5",
+                    "on-background": "#1a1c1a",
+                    "primary": "#475949",
+                    "outline": "#737872",
+                    "outline-variant": "#c3c8c1",
+                    "surface-container-low": "#f4f3f1",
+                    "background": "#faf9f6",
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "container-max": "1120px",
+                    "margin-desktop": "64px",
+                    "unit": "8px",
+                    "margin-mobile": "20px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "body-md": ["Inter"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "label-sm": ["13px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #faf9f6;
+            color: #1a1c1a;
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md">
+<!-- TopNavBar -->
+<header class="bg-surface dark:bg-surface border-b border-outline-variant dark:border-outline sticky top-0 z-50">
+<nav class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-gutter max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md text-on-surface dark:text-inverse-on-surface tracking-tight">The Local Gem</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-on-surface-variant dark:text-surface-variant font-label-sm text-label-sm uppercase hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-300" href="#">Menu</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-sm text-label-sm uppercase hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-300" href="#">Our Story</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-sm text-label-sm uppercase hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-300" href="#">Contact</a>
+<button class="bg-primary-container text-on-primary-container px-6 py-2 font-label-sm text-label-sm uppercase transition-transform duration-150 active:scale-95">Book a Table</button>
+</div>
+<div class="md:hidden">
+<span class="material-symbols-outlined text-primary">menu</span>
+</div>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[819px] flex items-end justify-start overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A minimalist overhead shot of a single perfectly plated gourmet dish featuring vibrant roasted vegetables and a central protein. The plate sits on a clean, light-textured stoneware surface. The lighting is soft, natural, and airy, creating a sophisticated and calm atmosphere. The color palette is dominated by neutral whites and warm greys, allowing the fresh sage green herbs and organic ingredients of the dish to pop with clarity and intentionality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3TFdFn4grBJqs1v1_LMUAl4B1mbVVM1kzjv0IYRfnf74v0MPRgeBbJraFSQ8v9RQEO5MmrZUNU6Q-zxJpudLW1iYszr6wS9nOcnzJ0m7odwdvG0Gbzg6Rad-pGP9MZwvVRqcXR1DnzwuS0efUXo-kWnnFwMxRI6uTzYN536oi27I5VX3lXGyos7PYH48fqTevQ4aYrNw6xTOTh5xK5popsPaQlvlQeDit33q_ip8VteXoZ8kNKG7o9mnlOgNMPDHZuXMklEe7NCaC"/>
+</div>
+<div class="relative z-10 px-margin-mobile md:px-margin-desktop pb-20 max-w-container-max mx-auto w-full">
+<h1 class="font-display-lg text-display-lg text-white max-w-md drop-shadow-sm">Authentic Flavors, Local Roots</h1>
+</div>
+</section>
+<!-- Menu Section -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop max-w-[800px] mx-auto">
+<div class="text-center mb-16">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-[0.2em]">Seasonal Selection</span>
+<h2 class="font-headline-md text-headline-md mt-2">The Menu</h2>
+</div>
+<div class="space-y-12">
+<!-- Item 1 -->
+<div class="flex flex-col md:flex-row justify-between items-baseline group hover:bg-surface-container-low p-4 transition-colors duration-300">
+<div class="flex-1 pr-8">
+<h3 class="font-headline-md text-[20px] mb-1">Heirloom Tomato Tart</h3>
+<p class="text-on-surface-variant font-body-md">Hand-pressed pastry, whipped local goat cheese, wild basil, aged balsamic.</p>
+</div>
+<span class="font-label-sm text-label-sm text-primary mt-2 md:mt-0">$18</span>
+</div>
+<!-- Item 2 -->
+<div class="flex flex-col md:flex-row justify-between items-baseline group hover:bg-surface-container-low p-4 transition-colors duration-300">
+<div class="flex-1 pr-8">
+<h3 class="font-headline-md text-[20px] mb-1">Pan-Seared Arctic Char</h3>
+<p class="text-on-surface-variant font-body-md">Fennel pollen crust, charred leeks, citrus emulsion, garden radishes.</p>
+</div>
+<span class="font-label-sm text-label-sm text-primary mt-2 md:mt-0">$34</span>
+</div>
+<!-- Item 3 -->
+<div class="flex flex-col md:flex-row justify-between items-baseline group hover:bg-surface-container-low p-4 transition-colors duration-300">
+<div class="flex-1 pr-8">
+<h3 class="font-headline-md text-[20px] mb-1">Sage Butter Gnocchi</h3>
+<p class="text-on-surface-variant font-body-md">Pillow-soft potato pasta, crispy mountain sage, toasted pine nuts, parmesan reggiano.</p>
+</div>
+<span class="font-label-sm text-label-sm text-primary mt-2 md:mt-0">$26</span>
+</div>
+<!-- Item 4 -->
+<div class="flex flex-col md:flex-row justify-between items-baseline group hover:bg-surface-container-low p-4 transition-colors duration-300">
+<div class="flex-1 pr-8">
+<h3 class="font-headline-md text-[20px] mb-1">Wood-Fired Ribeye</h3>
+<p class="text-on-surface-variant font-body-md">12oz grass-fed cut, smoked bone marrow butter, grilled seasonal greens.</p>
+</div>
+<span class="font-label-sm text-label-sm text-primary mt-2 md:mt-0">$48</span>
+</div>
+<!-- Item 5 -->
+<div class="flex flex-col md:flex-row justify-between items-baseline group hover:bg-surface-container-low p-4 transition-colors duration-300">
+<div class="flex-1 pr-8">
+<h3 class="font-headline-md text-[20px] mb-1">Local Honey Panna Cotta</h3>
+<p class="text-on-surface-variant font-body-md">Wildflower honey, macerated berries, shortbread crumble.</p>
+</div>
+<span class="font-label-sm text-label-sm text-primary mt-2 md:mt-0">$14</span>
+</div>
+</div>
+</section>
+<!-- Story Section -->
+<section class="py-32 bg-secondary-container">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-2 gap-16 items-center">
+<div class="order-2 md:order-1">
+<img class="rounded-xl grayscale-[20%] hover:grayscale-0 transition-all duration-700 aspect-[4/5] object-cover" data-alt="A detailed close-up shot of a local artisan farmer's weathered hands holding a basket of fresh, earthy root vegetables and vibrant greens. The setting is a rustic morning field with soft, golden-hour sunlight filtering through a light mist. The aesthetic is organic, truthful, and high-end, focusing on the quality and provenance of the ingredients. The lighting highlights the textures of the soil and the fresh dew on the leaves, aligning with the brand's commitment to sourcing locally." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzpeniDwzfgVY2dBe8_9cxPjp6tq6rUyFX7WjfKg6uHkRLigJlSTVjY7KC8k03GxrrWsu4azeU9xSBNFB2vcQVAaMxjbUOcRjdxRqc4-c6JPD5NDb3ROwlVld0xXBLSFTQKb8UkC7Dt_bTTYFq89ve3RVG8oXEphUxCk9l7IleBZ03DPCuP-gmo-FXxsR9sl87MuTzGRTz4CtHKjuFhG-no3aP5-H0v2ftlvjWEc0dR0zbDBlx-XQOgna6HCFp1H7BV_2H0NufrIb2"/>
+</div>
+<div class="order-1 md:order-2 space-y-8">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-[0.2em]">Our Story</span>
+<h2 class="font-display-lg text-display-lg">Rooted in the community.</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                        We believe the finest meals begin in the soil of our neighbors. By partnering exclusively with local family farms and independent foragers, we ensure every ingredient on your plate was harvested at its peak. This isn't just about food—it's about honoring the land and the hands that tend to it.
+                    </p>
+<div class="pt-4">
+<button class="border border-primary text-primary px-8 py-3 font-label-sm text-label-sm uppercase hover:bg-primary hover:text-white transition-colors duration-300">Read More</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Visit & Map Section -->
+<section class="py-32 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid md:grid-cols-12 gap-12">
+<div class="md:col-span-8 h-[500px] bg-surface-container overflow-hidden rounded-xl">
+<img class="w-full h-full object-cover opacity-80" data-alt="A minimalist architectural map view of a clean urban neighborhood, rendered in a sophisticated palette of soft greys, sage greens, and muted whites. The map highlights a central location with a subtle, elegant pin marker. The visual style is clean, modern, and uncluttered, echoing the interior design of a high-end minimalist restaurant. The lighting is bright and even, suggesting a clear day and an inviting destination." data-location="San Francisco" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCZkeDOHOAW2TDPEejpqd_cHwoYh44VVDfMuKbA7W3V5u6sV4806nfFJu91Rzh6aajJULyabd7ufNTbqhsg1dgWqIjcvQoabz6SPrvDjfjyrXzm1vjk3WzNoZAhZxnh84L6vnqDdUs-GV_3n4cBwk9KgLAUv754WEA85Zdr8qZ64H4KKsmIUsfDrTy65F5lbX6Wn-64fqN03b1r00Y0cRZ4GGMkkHRM7nfmes4AxkOq1EJ50s4qE1Kugk-7j4dmKGkpz0ns9F6iGXm"/>
+</div>
+<div class="md:col-span-4 flex flex-col justify-center space-y-12">
+<div>
+<h3 class="font-label-sm text-label-sm uppercase text-primary mb-4 tracking-widest">Visit Us</h3>
+<p class="font-body-lg text-body-lg">128 Artisan Way<br/>North Valley, ST 90210</p>
+</div>
+<div>
+<h3 class="font-label-sm text-label-sm uppercase text-primary mb-4 tracking-widest">Hours</h3>
+<ul class="space-y-2 font-body-md text-on-surface-variant">
+<li class="flex justify-between"><span>Mon - Thu</span> <span>5pm - 10pm</span></li>
+<li class="flex justify-between"><span>Fri - Sat</span> <span>5pm - 11pm</span></li>
+<li class="flex justify-between"><span>Sunday</span> <span>4pm - 9pm</span></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Reservation Section -->
+<section class="py-32 bg-surface-container-low">
+<div class="max-w-[600px] mx-auto px-margin-mobile text-center">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-[0.2em] mb-4 block">Table Service</span>
+<h2 class="font-display-lg text-display-lg mb-12">Reservations</h2>
+<form class="space-y-8 text-left">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="border-b border-outline py-2">
+<label class="font-label-sm text-label-sm uppercase text-on-surface-variant mb-1 block">Full Name</label>
+<input class="w-full bg-transparent border-none p-0 focus:ring-0 text-body-md placeholder-outline-variant" placeholder="E.g. Jane Doe" type="text"/>
+</div>
+<div class="border-b border-outline py-2">
+<label class="font-label-sm text-label-sm uppercase text-on-surface-variant mb-1 block">Guests</label>
+<select class="w-full bg-transparent border-none p-0 focus:ring-0 text-body-md">
+<option>2 People</option>
+<option>3 People</option>
+<option>4 People</option>
+<option>5+ People</option>
+</select>
+</div>
+<div class="border-b border-outline py-2">
+<label class="font-label-sm text-label-sm uppercase text-on-surface-variant mb-1 block">Date</label>
+<input class="w-full bg-transparent border-none p-0 focus:ring-0 text-body-md" type="date"/>
+</div>
+<div class="border-b border-outline py-2">
+<label class="font-label-sm text-label-sm uppercase text-on-surface-variant mb-1 block">Time</label>
+<input class="w-full bg-transparent border-none p-0 focus:ring-0 text-body-md" type="time"/>
+</div>
+</div>
+<div class="pt-8 text-center">
+<button class="w-full bg-primary text-white py-4 font-label-sm text-label-sm uppercase tracking-widest hover:opacity-90 transition-opacity" type="submit">Request Table</button>
+</div>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container-high border-t border-outline-variant dark:border-outline">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-20 max-w-container-max mx-auto space-y-8 md:space-y-0">
+<div class="font-headline-md text-headline-md text-on-surface dark:text-inverse-on-surface">The Local Gem</div>
+<div class="flex space-x-8">
+<a class="text-on-surface-variant dark:text-surface-variant font-label-sm text-label-sm uppercase hover:text-primary transition-colors" href="#">Instagram</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-sm text-label-sm uppercase hover:text-primary transition-colors" href="#">Facebook</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-sm text-label-sm uppercase hover:text-primary transition-colors" href="#">Privacy</a>
+</div>
+<div class="font-body-md text-body-md text-on-surface-variant">
+                © 2024 The Local Gem. Crafted with intention.
+            </div>
+</div>
+</footer>
+</body></html>
